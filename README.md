@@ -611,11 +611,7 @@ npm start
 
 > If ports conflict, set `REACT_APP_API` in frontend to point to backend host, or edit `src/api.js`.
 
-## Deliverables to submit
 
-* GitHub repo with `/backend` and `/frontend` folders
-* README.md (this file)
-* 1-2 minute demo video showing: product list, add to cart, change qty, checkout modal, receipt
 
 ## Notes / Bonus
 
